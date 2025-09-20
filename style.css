@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+  --bg: #f2f5fa;
+  --accent: #000;
+  --primary: #000;
+  --secondary: rgba(0,0,0,0.7);
+  --btn-bg: #000;
+  --btn-text: #fff;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+.hero {
+  background: url('btn01.jpg') center/cover no-repeat;
+  min-height: 100vh;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1rem;
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #f2f5fa;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.menu a {
+  text-decoration: none;
+  color: var(--secondary);
+  font-weight: 500;
+}
+
+.login-btn {
+  padding: 0.5rem 1rem;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.hero-content {
+  text-align: center;
+  margin: auto;
+  padding: 4rem;
+  background: rgba(255,255,255,0.8);
+  border-radius: 9px;
+  max-width: 600px;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin: 0 0 1rem;
+}
+
+.hero-content p {
+  font-size: 1rem;
+  margin: 0 0 2rem;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: var(--btn-bg);
+  color: var(--btn-text);
+}
+
+.btn.secondary {
+  background: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+}
+
+
+
+
+
+/* Simple modal styling */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  width: 400px;
+  text-align: center;
+  animation: fadeIn 0.4s ease;
+}
+
+.close {
+  position: absolute;
+  top: 15px; right: 15px;
+  cursor: pointer;
+  font-size: 1.5rem;
+}
+
+
+
+
+
+
+/* Overlay */
+.login-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  backdrop-filter: blur(6px);
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.4s ease;
+  z-index: 999;
+}
+
+/* Card */
+.login-card {
+  background: linear-gradient(135deg, #ffffff, #f5f5f5);
+  padding: 2.5rem;
+  border-radius: 18px;
+  text-align: center;
+  width: 320px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+  transform: translateY(-50px);
+  opacity: 0;
+  animation: slideUp 0.6s forwards;
+}
+
+.login-card h2 {
+  margin-bottom: 0.5rem;
+  font-size: 1.8rem;
+}
+
+.login-card p {
+  margin-bottom: 1.5rem;
+  color: #555;
+}
+
+/* Inputs */
+.login-card input {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  font-size: 1rem;
+}
+
+.login-card input:focus {
+  border-color: #000;
+}
+
+/* Close button */
+.login-card .close {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #333;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes slideUp {
+  to { transform: translateY(0); opacity: 1; }
+}
